@@ -116,6 +116,7 @@ Dogru diaqnoz ve hell ne ola biler?
 
 Cavab:
 collect ola biler problem. cunki o butun datani getirirde. onu show ile deyissek duzeler yeqin ki.
+ya da komandaya qulaq asmaq lazimdi :D
 
 === APACHE KAFKA ===
 
